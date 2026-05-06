@@ -1,0 +1,14 @@
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.AssemblyInfoInputs.cache
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.AssemblyInfo.cs
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.csproj.CoreCompileInputs.cache
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\bin\Debug\net8.0\ConverterProject.exe
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\bin\Debug\net8.0\ConverterProject.deps.json
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\bin\Debug\net8.0\ConverterProject.runtimeconfig.json
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\bin\Debug\net8.0\ConverterProject.dll
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\bin\Debug\net8.0\ConverterProject.pdb
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.dll
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\refint\ConverterProject.dll
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.pdb
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ConverterProject.genruntimeconfig.cache
+C:\Users\LitovchenkoAA\source\repos\ConverterProject\ConverterProject\obj\Debug\net8.0\ref\ConverterProject.dll
